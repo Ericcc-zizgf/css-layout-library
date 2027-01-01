@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CSS 排版資料庫</title>
+<meta name="description" content="看圖找版面，每個版面都能改程式碼、拖動寬度看手機和電腦的樣子，還能自己練習。">
+<link rel="icon" href="images/wreath.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="phone-bar">
+  <a class="name" href="#">CSS 排版資料庫</a>
+  <button id="menu-open" aria-expanded="false" aria-controls="side">選單</button>
+</div>
+<div id="shade"></div>
+
+<aside id="side">
+  <a class="name" href="#">CSS<br>排版資料庫</a>
+  <nav id="nav" aria-label="所有版面"></nav>
+</aside>
+
+<main id="home">
+  <div class="head">
+    <h1>總覽</h1>
+    <label><span class="sr">搜尋版面</span><input id="word" type="search" placeholder="搜尋版面，例如 置中、grid"></label>
+  </div>
+
+  <div class="boards" id="boards">
+    <section class="panel">
+      <h2>先學這 <span id="first-count"></span> 個</h2>
+      <ol id="first" class="thumbs"></ol>
+    </section>
+    <section class="panel">
+      <h2>學習進度</h2>
+      <p class="big"><strong id="learned-count"></strong> / <span id="all-count"></span></p>
+      <div id="progress"></div>
+    </section>
+  </div>
+
+  <section class="panel" id="all">
+    <h2 id="count" role="status"></h2>
+    <div id="list"></div>
+  </section>
+
+  <section class="panel" id="lookup">
+    <h2>想做什麼，寫哪一行</h2>
+    <ul id="lines"></ul>
+  </section>
+</main>
+
+<main id="detail" hidden></main>
+
+<script src="layouts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
